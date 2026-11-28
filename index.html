@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#241a16">
+  <meta name="description" content="Кофельница — кофе, вафли и десерты в Нефтекамске. пр. Ленина, 216.">
+  <title>Кофельница — кофейня в Нефтекамске</title>
+  <style>
+    :root{--bg:#f7f1e9;--ink:#2b211c;--muted:#796b61;--coffee:#70452f;--coffee2:#9b6848;--cream:#fffaf3;--line:#e8ddd1;--gold:#d49b50}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Arial,sans-serif;line-height:1.55}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1140px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(36,26,22,.96);color:#fffaf3;backdrop-filter:blur(12px)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-family:Georgia,serif;font-size:27px;font-weight:bold;letter-spacing:.2px}.brand span{color:#d9a36d}
+    .links{display:flex;gap:28px;font-size:14px;color:#eaded3}.links a:hover{color:#e4b27d}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;background:#c18a5c;color:#241a16;border-radius:999px;padding:12px 20px;font-weight:700;font-size:14px;transition:.2s}
+    .nav-cta:hover,.btn:hover{background:#d7a574;transform:translateY(-2px)}
+    .hero{min-height:610px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:48px;padding:64px 0}
+    .eyebrow{color:var(--coffee2);font-size:12px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase}
+    h1{font-family:Georgia,serif;font-size:clamp(48px,6vw,76px);line-height:1.02;letter-spacing:-2px;margin:18px 0}
+    h1 em{color:var(--coffee2);font-weight:400}.lead{font-size:18px;color:var(--muted);max-width:490px}
+    .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0}.btn.secondary{background:transparent;border:1px solid #bda995;color:var(--ink)}
+    .rating{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:14px}.stars{color:#d49b50;letter-spacing:2px;font-size:18px}
+    .hero-photo{position:relative;height:470px;border-radius:230px 230px 24px 24px;overflow:hidden;box-shadow:0 25px 60px #553a2828}
+    .hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
+    .photo-tag{position:absolute;bottom:22px;left:22px;background:var(--cream);padding:14px 18px;border-radius:14px;font-family:Georgia,serif;font-size:18px}
+    section{padding:84px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 42px}.section-head h2{font: bold clamp(34px,4vw,48px) Georgia,serif;margin:10px 0}.section-head p{color:var(--muted);margin:0}
+    .menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.menu-card{background:var(--cream);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:.25s}.menu-card:hover{transform:translateY(-5px);box-shadow:0 16px 35px #553a2818}
+    .menu-card img{width:100%;height:205px;object-fit:cover;display:block}.menu-info{padding:20px}.menu-info h3{font: bold 23px Georgia,serif;margin:0 0 8px}.menu-info p{color:var(--muted);font-size:14px;min-height:44px;margin:0 0 14px}.price{font-weight:800;color:var(--coffee)}
+    .note{text-align:center;color:var(--muted);font-size:12px;margin-top:20px}
+    .about{background:#2b211c;color:#fff8f0}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about img{width:100%;height:390px;object-fit:cover;border-radius:20px}.about h2{font: bold 44px/1.1 Georgia,serif;margin:12px 0 20px}.about p{color:#d8c9bc}.features{display:flex;gap:24px;flex-wrap:wrap;margin-top:26px}.feature{border-left:2px solid #c18a5c;padding-left:12px}.feature b{display:block;font:24px Georgia,serif;color:#e7b985}.feature small{color:#d8c9bc}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}.contact-card{background:var(--cream);border:1px solid var(--line);border-radius:20px;padding:30px}.contact-card h3{font: bold 27px Georgia,serif;margin:0 0 18px}.contact-line{display:flex;gap:13px;margin:18px 0;color:var(--muted)}.contact-line strong{display:block;color:var(--ink)}.map{min-height:300px;border-radius:20px;overflow:hidden;background:linear-gradient(135deg,#d9d0c4,#c5b5a4);display:grid;place-items:center;text-align:center;padding:25px}.map-inner{background:#fffaf3e8;border-radius:18px;padding:25px;max-width:320px}.map-pin{font-size:36px}.map a{display:inline-block;margin-top:10px;color:var(--coffee);font-weight:800;text-decoration:underline}
+    footer{background:#241a16;color:#d8c9bc;padding:28px 0;font-size:13px}.footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer b{font:22px Georgia,serif;color:#fff8f0}
+    .mobile-menu{display:none}
+    @media(max-width:800px){.links{display:none}.mobile-menu{display:block;color:#fff;background:none;border:0;font-size:24px}.nav-cta{padding:10px 14px}.hero{grid-template-columns:1fr;padding:48px 0;gap:28px}.hero-photo{height:390px;max-width:520px;width:100%;margin:auto}.menu-grid{grid-template-columns:repeat(2,1fr)}.about-grid,.contact-grid{grid-template-columns:1fr}.about img{order:2}.about h2{font-size:38px}}
+    @media(max-width:520px){.wrap{width:min(100% - 28px,1140px)}.nav{height:66px}.brand{font-size:23px}.nav-cta{font-size:12px;padding:9px 12px}.hero{min-height:0}.hero-photo{height:330px}.menu-grid{grid-template-columns:1fr}.menu-card img{height:220px}section{padding:62px 0}.contact-card{padding:23px}.footer{display:block}.footer>*{margin:8px 0}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home">Ко<span>фе</span>льница</a>
+    <nav class="links"><a href="#home">Главная</a><a href="#menu">Меню</a><a href="#about">О кофейне</a><a href="#contacts">Контакты</a></nav>
+    <a class="nav-cta" href="tel:+79083564716">Позвонить</a>
+  </div>
+</header>
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow">Кофейня · Нефтекамск</div>
+      <h1>Место, где<br>пахнет <em>счастьем</em></h1>
+      <p class="lead">Классический и авторский кофе, аппетитные вафли, десерты и напитки. Заходите за любимым вкусом и хорошим настроением.</p>
+      <div class="hero-actions"><a class="btn" href="#menu">Посмотреть меню</a><a class="btn secondary" href="#contacts">Как нас найти</a></div>
+      <div class="rating"><span class="stars">★★★★★</span><b>4,8</b><span>242 отзыва в Google · по данным на скриншоте</span></div>
+    </div>
+    <div class="hero-photo">
+      <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1100&q=85" alt="Уютный интерьер кофейни">
+      <div class="photo-tag">Твоя маленькая кофейная пауза ☕</div>
+    </div>
+  </div>
+
+  <section id="menu">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Что попробовать</div><h2>Наше меню</h2><p>Выбирайте напиток или десерт по настроению. В меню кофейни есть классический и авторский кофе, вафли, холодные напитки и сладости.</p></div>
+      <div class="menu-grid">
+        <article class="menu-card">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80" alt="Чашка кофе">
+          <div class="menu-info"><h3>Кофе</h3><p>Эспрессо, американо, капучино и авторские кофейные напитки.</p><span class="price">Классика и авторские вкусы</span></div></article>
+        <article class="menu-card"><img src="https://images.unsplash.com/photo-1562376552-0d160a2f238d?auto=format&fit=crop&w=800&q=80" alt="Вафли с ягодами">
+          <div class="menu-info"><h3>Вафли</h3><p>Бельгийские и гонконгские вафли с аппетитными добавками.</p><span class="price">Сладкое настроение</span></div></article>
+        <article class="menu-card"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80" alt="Шоколадный торт">
+          <div class="menu-info"><h3>Десерты</h3><p>Нежные десерты и угощения к чашке любимого кофе.</p><span class="price">К чаю и кофе</span></div></article>
+        <article class="menu-card"><img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=800&q=80" alt="Освежающий напиток">
+          <div class="menu-info"><h3>Холодные напитки</h3><p>Освежающие напитки для прогулок и тёплых дней.</p><span class="price">Освежись и отдохни</span></div></article>
+        <article class="menu-card"><img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=800&q=80" alt="Молочный коктейль">
+          <div class="menu-info"><h3>Бабл-ти</h3><p>Яркие холодные напитки с необычными вкусами.</p><span class="price">Попробуй что-то новое</span></div></article>
+        <article class="menu-card">
+          <div class="menu-info"><h3>Сладости</h3><p>Небольшие угощения, которые делают день приятнее.</p><span class="price">Для взрослых и детей</span></div></article>
+      </div>
+      <p class="note">* Подробный ассортимент и актуальные цены лучше уточнить у кофейни. Фотографии на сайте — иллюстративные.</p>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div><div class="eyebrow" style="color:#d9a36d">Немного уюта</div><h2>Не просто кофе.<br>Место для встреч.</h2><p>«Кофельница» — кофейня в Нефтекамске, куда можно заглянуть за ароматным кофе, поболтать с друзьями или устроить себе небольшой сладкий перерыв.</p><p>Будем рады видеть вас в гостях!</p><div class="features"><div class="feature"><b>4,8 ★</b><small>оценка Google</small></div><div class="feature"><b>до 23:00</b><small>работаем ежедневно*</small></div><div class="feature"><b>☕</b><small>кофе и десерты</small></div></div></div>
+      <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1000&q=85" alt="Интерьер уютной кофейни">
+    </div>
+  </section>
+
+  <section id="contacts">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Ждём вас</div><h2>Как нас найти</h2><p>Заглядывайте на чашечку кофе — будем рады!</p></div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Кофельница</h3>
+          <div class="contact-line"><span>📍</span><div><strong>Адрес</strong>пр. Ленина, 216, Нефтекамск,<br>Республика Башкортостан, 452683</div></div>
+          <div class="contact-line"><span>☎️</span><div><strong>Телефон</strong><a href="tel:+79083564716">8 (908) 356-47-16</a></div></div>
+          <div class="contact-line"><span>🕒</span><div><strong>Часы работы</strong>По информации на скриншоте — закрытие в 23:00. Точное расписание уточняйте перед визитом.</div></div>
+          <a class="btn" href="https://yandex.ru/maps/?text=Нефтекамск%2C%20проспект%20Ленина%2C%20216" target="_blank" rel="noopener">Построить маршрут</a>
+        </div>
+        <div class="map"><div class="map-inner"><div class="map-pin">📍</div><h3>Мы на проспекте Ленина</h3><p>Нефтекамск, пр. Ленина, 216</p><a href="https://yandex.ru/maps/?text=Нефтекамск%2C%20проспект%20Ленина%2C%20216" target="_blank" rel="noopener">Открыть карту →</a></div></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap footer"><b>Кофельница ☕</b><span>Нефтекамск · пр. Ленина, 216</span><span>© 2026 Кофельница. Информационный сайт.</span></div></footer>
+</body>
+</html>
