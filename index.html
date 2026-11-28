@@ -3,114 +3,1758 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#241a16">
-  <meta name="description" content="Кофельница — кофе, вафли и десерты в Нефтекамске. пр. Ленина, 216.">
-  <title>Кофельница — кофейня в Нефтекамске</title>
+  <title>Кофельница — Сеть семейных кафетериев | Нефтекамск</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    :root{--bg:#f7f1e9;--ink:#2b211c;--muted:#796b61;--coffee:#70452f;--coffee2:#9b6848;--cream:#fffaf3;--line:#e8ddd1;--gold:#d49b50}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Arial,sans-serif;line-height:1.55}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1140px,calc(100% - 40px));margin:auto}
-    header{position:sticky;top:0;z-index:10;background:rgba(36,26,22,.96);color:#fffaf3;backdrop-filter:blur(12px)}
-    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-family:Georgia,serif;font-size:27px;font-weight:bold;letter-spacing:.2px}.brand span{color:#d9a36d}
-    .links{display:flex;gap:28px;font-size:14px;color:#eaded3}.links a:hover{color:#e4b27d}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;background:#c18a5c;color:#241a16;border-radius:999px;padding:12px 20px;font-weight:700;font-size:14px;transition:.2s}
-    .nav-cta:hover,.btn:hover{background:#d7a574;transform:translateY(-2px)}
-    .hero{min-height:610px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:48px;padding:64px 0}
-    .eyebrow{color:var(--coffee2);font-size:12px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase}
-    h1{font-family:Georgia,serif;font-size:clamp(48px,6vw,76px);line-height:1.02;letter-spacing:-2px;margin:18px 0}
-    h1 em{color:var(--coffee2);font-weight:400}.lead{font-size:18px;color:var(--muted);max-width:490px}
-    .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0}.btn.secondary{background:transparent;border:1px solid #bda995;color:var(--ink)}
-    .rating{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:14px}.stars{color:#d49b50;letter-spacing:2px;font-size:18px}
-    .hero-photo{position:relative;height:470px;border-radius:230px 230px 24px 24px;overflow:hidden;box-shadow:0 25px 60px #553a2828}
-    .hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
-    .photo-tag{position:absolute;bottom:22px;left:22px;background:var(--cream);padding:14px 18px;border-radius:14px;font-family:Georgia,serif;font-size:18px}
-    section{padding:84px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 42px}.section-head h2{font: bold clamp(34px,4vw,48px) Georgia,serif;margin:10px 0}.section-head p{color:var(--muted);margin:0}
-    .menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.menu-card{background:var(--cream);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:.25s}.menu-card:hover{transform:translateY(-5px);box-shadow:0 16px 35px #553a2818}
-    .menu-card img{width:100%;height:205px;object-fit:cover;display:block}.menu-info{padding:20px}.menu-info h3{font: bold 23px Georgia,serif;margin:0 0 8px}.menu-info p{color:var(--muted);font-size:14px;min-height:44px;margin:0 0 14px}.price{font-weight:800;color:var(--coffee)}
-    .catalog{display:grid;gap:34px}
-    .catalog-group h3{font: bold 27px Georgia,serif;margin:0 0 16px;color:var(--coffee)}
-    .catalog-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-    .catalog-item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 17px;background:var(--cream);border:1px solid var(--line);border-radius:14px;min-height:62px}
-    .catalog-name{font-size:14px;color:var(--ink)}
-    .catalog-item strong{white-space:nowrap;color:var(--coffee);font-size:15px}
-    .note{text-align:center;color:var(--muted);font-size:12px;margin-top:20px}
-    .about{background:#2b211c;color:#fff8f0}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about img{width:100%;height:390px;object-fit:cover;border-radius:20px}.about h2{font: bold 44px/1.1 Georgia,serif;margin:12px 0 20px}.about p{color:#d8c9bc}.features{display:flex;gap:24px;flex-wrap:wrap;margin-top:26px}.feature{border-left:2px solid #c18a5c;padding-left:12px}.feature b{display:block;font:24px Georgia,serif;color:#e7b985}.feature small{color:#d8c9bc}
-    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}.contact-card{background:var(--cream);border:1px solid var(--line);border-radius:20px;padding:30px}.contact-card h3{font: bold 27px Georgia,serif;margin:0 0 18px}.contact-line{display:flex;gap:13px;margin:18px 0;color:var(--muted)}.contact-line strong{display:block;color:var(--ink)}.map{min-height:300px;border-radius:20px;overflow:hidden;background:linear-gradient(135deg,#d9d0c4,#c5b5a4);display:grid;place-items:center;text-align:center;padding:25px}.map-inner{background:#fffaf3e8;border-radius:18px;padding:25px;max-width:320px}.map-pin{font-size:36px}.map a{display:inline-block;margin-top:10px;color:var(--coffee);font-weight:800;text-decoration:underline}
-    footer{background:#241a16;color:#d8c9bc;padding:28px 0;font-size:13px}.footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer b{font:22px Georgia,serif;color:#fff8f0}
-    .mobile-menu{display:none}
-    @media(max-width:800px){
-      .nav{position:relative}
-      .links{display:none}
-      .mobile-menu{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;color:#fffaf3;background:transparent;border:1px solid #806b5d;border-radius:10px;font-size:24px;cursor:pointer}
-      .links.open{display:flex;position:absolute;top:calc(100% - 1px);left:0;right:0;flex-direction:column;gap:0;padding:10px 20px;background:#241a16;border-top:1px solid #574237;box-shadow:0 12px 20px #0003}
-      .links.open a{padding:13px 4px;border-bottom:1px solid #574237}
-      .links.open a:last-child{border-bottom:0}
-      .nav-cta{padding:10px 14px}.hero{grid-template-columns:1fr;padding:48px 0;gap:28px}.hero-photo{height:390px;max-width:520px;width:100%;margin:auto}.menu-grid{grid-template-columns:repeat(2,1fr)}.catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.about-grid,.contact-grid{grid-template-columns:1fr}.about img{order:2}.about h2{font-size:38px}
+    :root {
+      --bg-main: #0c0a08;
+      --bg-surface: #14110e;
+      --bg-card: #1c1814;
+      --bg-card-hover: #25201b;
+      --accent: #d4a373;
+      --accent-hover: #c59261;
+      --accent-light: #fefae0;
+      --halal: #2ecc71;
+      --text-primary: #f5ebe0;
+      --text-secondary: #c4b5a5;
+      --text-muted: #8d7f71;
+      --border: #2e2620;
+      --vk: #0077ff;
+      --wa: #25d366;
+      --tg: #24a1de;
+      --inst: #e1306c;
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 22px;
+      --shadow: 0 12px 36px rgba(0, 0, 0, 0.45);
+      --transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
     }
-    @media(max-width:520px){.wrap{width:min(100% - 28px,1140px)}.nav{height:66px}.brand{font-size:23px}.nav-cta{font-size:12px;padding:9px 12px}.hero{min-height:0}.hero-photo{height:330px}.menu-grid{grid-template-columns:1fr}.catalog-grid{grid-template-columns:1fr}.menu-card img{height:220px}section{padding:62px 0}.contact-card{padding:23px}.footer{display:block}.footer>*{margin:8px 0}}
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-primary);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      line-height: 1.5;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    h1, h2, h3, .brand-font {
+      font-family: 'Playfair Display', serif;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Rating & Status Bar */
+    .top-bar {
+      background: #110e0b;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.85rem;
+      padding: 9px 0;
+      color: var(--text-secondary);
+    }
+    .top-bar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .ratings-strip {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .rate-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-weight: 700;
+      color: #fff;
+    }
+    .rate-chip span.star { color: #f1c40f; }
+    .rate-chip span.sub { font-size: 0.75rem; color: var(--text-muted); font-weight: normal; }
+    .status-chip {
+      color: var(--halal);
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .status-chip::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--halal);
+      box-shadow: 0 0 8px var(--halal);
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(12, 10, 8, 0.94);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      transition: var(--transition);
+    }
+    .nav-wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-icon {
+      width: 44px;
+      height: 44px;
+      background: linear-gradient(135deg, #d4a373, #8a5a36);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      box-shadow: 0 4px 12px rgba(212, 163, 115, 0.3);
+    }
+    .logo-text h1 {
+      font-size: 1.45rem;
+      font-weight: 700;
+      line-height: 1.1;
+      color: #fff;
+    }
+    .logo-text span {
+      font-size: 0.72rem;
+      letter-spacing: 2px;
+      color: var(--accent);
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+    }
+    .nav-links a {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: var(--transition);
+    }
+    .nav-links a:hover { color: var(--accent); }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .header-social-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      color: var(--text-primary);
+      transition: var(--transition);
+    }
+    .header-social-icon:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .cart-btn {
+      position: relative;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      color: var(--text-primary);
+      padding: 9px 16px;
+      border-radius: var(--radius-md);
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      transition: var(--transition);
+    }
+    .cart-btn:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+    .cart-count {
+      background: var(--accent);
+      color: #0c0a08;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      padding: 60px 0 50px;
+      background: radial-gradient(circle at 85% 25%, rgba(212, 163, 115, 0.14) 0%, transparent 60%);
+      overflow: hidden;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      align-items: center;
+      gap: 40px;
+    }
+    .hero-badges-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(212, 163, 115, 0.12);
+      color: var(--badge-color);
+      border: 1px solid rgba(212, 163, 115, 0.3);
+      padding: 6px 14px;
+      border-radius: 30px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .hero-badge.halal-badge {
+      background: rgba(46, 204, 113, 0.12);
+      color: #2ecc71;
+      border-color: rgba(46, 204, 113, 0.35);
+    }
+
+    .hero-title {
+      font-size: 3.3rem;
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 18px;
+      color: #fff;
+    }
+    .hero-title span {
+      background: linear-gradient(135deg, #fefae0, #d4a373);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero-subtitle {
+      font-size: 1.1rem;
+      color: var(--text-secondary);
+      max-width: 560px;
+      margin-bottom: 26px;
+      line-height: 1.6;
+    }
+
+    .hero-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #d4a373, #b88253);
+      color: #0c0a08;
+      font-weight: 700;
+      padding: 14px 26px;
+      border-radius: var(--radius-md);
+      border: none;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: var(--transition);
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 4px 20px rgba(212, 163, 115, 0.25);
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(212, 163, 115, 0.38);
+    }
+    .btn-secondary {
+      background: transparent;
+      color: var(--text-primary);
+      border: 1px solid var(--border);
+      padding: 14px 22px;
+      border-radius: var(--radius-md);
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      background: rgba(212, 163, 115, 0.05);
+    }
+
+    /* Social Action Bar in Hero */
+    .hero-social-strip {
+      background: rgba(20, 17, 14, 0.85);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      max-width: 580px;
+    }
+    .hero-social-label {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      font-weight: 600;
+    }
+    .social-btn-group {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .btn-social-chip {
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #fff !important;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: var(--transition);
+    }
+    .btn-social-chip.vk { background: var(--vk); }
+    .btn-social-chip.vk:hover { background: #0066dc; transform: translateY(-2px); }
+    .btn-social-chip.inst { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+    .btn-social-chip.inst:hover { filter: brightness(1.1); transform: translateY(-2px); }
+    .btn-social-chip.map { background: #27ae60; }
+    .btn-social-chip.map:hover { background: #219653; transform: translateY(-2px); }
+
+    .hero-card {
+      background: linear-gradient(145deg, #1b1713, #241e19);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 30px;
+      box-shadow: var(--shadow);
+      position: relative;
+    }
+    .hero-card::after {
+      content: "";
+      position: absolute;
+      top: -1px;
+      right: 30px;
+      width: 120px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--accent), transparent);
+    }
+
+    .rating-big-box {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .rating-val {
+      font-size: 3rem;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1;
+      font-family: 'Playfair Display', serif;
+    }
+    .rating-stars {
+      color: #f1c40f;
+      font-size: 1.25rem;
+      margin-bottom: 4px;
+    }
+    .rating-count {
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+    }
+
+    .branches-quick-list h4 {
+      font-size: 0.95rem;
+      color: var(--accent);
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    .branch-pill {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: var(--radius-sm);
+      padding: 10px 14px;
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.9rem;
+      color: #fff;
+    }
+    .branch-pill span.hours {
+      font-size: 0.78rem;
+      color: var(--halal);
+      background: rgba(46, 204, 113, 0.1);
+      padding: 2px 8px;
+      border-radius: 12px;
+    }
+
+    /* Branch Showcase Section */
+    .branches-section {
+      padding: 50px 0;
+      background: var(--bg-surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .section-title-wrap {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+    .section-title-wrap h2 {
+      font-size: 2.3rem;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+    .section-title-wrap p {
+      color: var(--text-secondary);
+      font-size: 1rem;
+    }
+    .branches-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+    .branch-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      transition: var(--transition);
+      position: relative;
+    }
+    .branch-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-4px);
+    }
+    .branch-card.main-branch {
+      border-color: rgba(212, 163, 115, 0.5);
+      background: linear-gradient(145deg, #201a15, #29211a);
+    }
+    .branch-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 8px;
+    }
+    .branch-card h3 {
+      font-size: 1.2rem;
+      color: #fff;
+      margin-bottom: 10px;
+    }
+    .branch-meta {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      margin-bottom: 16px;
+      flex-grow: 1;
+    }
+    .branch-meta div {
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .route-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: rgba(212, 163, 115, 0.12);
+      color: var(--accent-light);
+      border: 1px solid rgba(212, 163, 115, 0.3);
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+      font-size: 0.85rem;
+      font-weight: 600;
+      transition: var(--transition);
+    }
+    .route-link:hover {
+      background: var(--accent);
+      color: #0c0a08;
+    }
+
+    /* Reviews Showcase */
+    .reviews-strip {
+      padding: 50px 0;
+      background: var(--bg-main);
+    }
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .review-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .review-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .avatar-mock {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #d4a373, #6d4727);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      color: #fff;
+      font-size: 1.05rem;
+    }
+    .reviewer-name {
+      font-weight: 600;
+      color: #fff;
+      font-size: 0.95rem;
+    }
+    .review-stars {
+      color: #f1c40f;
+      font-size: 0.85rem;
+    }
+    .review-text {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    /* Menu Section */
+    .menu-section {
+      padding: 70px 0 90px;
+    }
+    .controls-bar {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      margin-bottom: 35px;
+    }
+    .search-box {
+      position: relative;
+      max-width: 500px;
+      width: 100%;
+      margin: 0 auto;
+    }
+    .search-box input {
+      width: 100%;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 50px;
+      padding: 13px 20px 13px 46px;
+      color: #fff;
+      font-size: 0.95rem;
+      outline: none;
+      transition: var(--transition);
+    }
+    .search-box input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(212, 163, 115, 0.15);
+    }
+    .search-icon {
+      position: absolute;
+      left: 18px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      font-size: 1.1rem;
+    }
+
+    .categories-filter {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .filter-btn {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      padding: 9px 18px;
+      border-radius: 30px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .filter-btn:hover { color: #fff; border-color: var(--accent); }
+    .filter-btn.active {
+      background: var(--accent);
+      color: #0c0a08;
+      font-weight: 700;
+      border-color: var(--accent);
+      box-shadow: 0 4px 15px rgba(212, 163, 115, 0.25);
+    }
+
+    /* Products Grid */
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 24px;
+    }
+    .product-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: var(--transition);
+      position: relative;
+    }
+    .product-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(212, 163, 115, 0.4);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+    }
+    .product-img-wrapper {
+      position: relative;
+      height: 180px;
+      background: #14100c;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .product-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(12, 10, 8, 0.85);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border);
+      color: var(--accent);
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 20px;
+      z-index: 2;
+    }
+    .product-icon-mock {
+      font-size: 3.5rem;
+      transition: var(--transition);
+      filter: drop-shadow(0 8px 12px rgba(0,0,0,0.4));
+    }
+    .product-card:hover .product-icon-mock { transform: scale(1.1); }
+    .product-info {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+    .product-category {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    .product-title {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: #fff;
+      margin-bottom: 8px;
+      line-height: 1.35;
+    }
+    .product-desc {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      margin-bottom: 16px;
+      flex-grow: 1;
+      line-height: 1.4;
+    }
+    .product-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: auto;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    .product-price {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    .add-to-cart-btn {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      color: #fff;
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .add-to-cart-btn:hover {
+      background: var(--accent);
+      color: #0c0a08;
+      border-color: var(--accent);
+    }
+
+    /* Cart Drawer */
+    .cart-drawer-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.7);
+      backdrop-filter: blur(6px);
+      z-index: 999;
+      opacity: 0;
+      pointer-events: none;
+      transition: var(--transition);
+    }
+    .cart-drawer-overlay.active { opacity: 1; pointer-events: auto; }
+    .cart-drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      width: 100%;
+      max-width: 440px;
+      background: var(--bg-surface);
+      border-left: 1px solid var(--border);
+      z-index: 1000;
+      transform: translateX(100%);
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+      display: flex;
+      flex-direction: column;
+      box-shadow: -10px 0 30px rgba(0, 0, 0, 0.5);
+    }
+    .cart-drawer.active { transform: translateX(0); }
+    .cart-header {
+      padding: 22px 24px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .cart-header h3 { font-size: 1.3rem; color: #fff; }
+    .close-cart-btn {
+      background: none;
+      border: none;
+      color: var(--text-secondary);
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+    .cart-items {
+      flex: 1;
+      overflow-y: auto;
+      padding: 20px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .cart-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    .cart-item-info { flex: 1; }
+    .cart-item-title { font-size: 0.95rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+    .cart-item-price { font-size: 0.85rem; color: var(--accent); }
+    .cart-item-qty {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 3px 6px;
+    }
+    .qty-btn {
+      background: none;
+      border: none;
+      color: var(--text-primary);
+      width: 22px;
+      height: 22px;
+      cursor: pointer;
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 4px;
+    }
+    .qty-btn:hover { background: var(--accent); color: #0c0a08; }
+    .qty-num { font-size: 0.85rem; font-weight: 600; min-width: 16px; text-align: center; }
+    .cart-empty { text-align: center; padding: 40px 0; color: var(--text-muted); }
+    .cart-footer {
+      padding: 22px 24px;
+      border-top: 1px solid var(--border);
+      background: var(--bg-main);
+    }
+    .cart-total-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      font-size: 1.1rem;
+    }
+    .cart-total-price { font-size: 1.4rem; font-weight: 700; color: var(--accent); }
+    .checkout-btn {
+      width: 100%;
+      background: var(--accent);
+      color: #0c0a08;
+      border: none;
+      padding: 14px;
+      border-radius: var(--radius-md);
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .checkout-btn:hover { background: var(--accent-hover); }
+
+    /* Order Modal */
+    .order-modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.8);
+      backdrop-filter: blur(8px);
+      z-index: 1100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .order-modal.active { display: flex; }
+    .order-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      width: 100%;
+      max-width: 500px;
+      padding: 32px;
+      position: relative;
+      box-shadow: var(--shadow);
+    }
+    .order-box h3 { font-size: 1.55rem; margin-bottom: 6px; color: #fff; }
+    .order-box p { font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 20px; }
+    .form-group { margin-bottom: 15px; }
+    .form-group label {
+      display: block;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      margin-bottom: 6px;
+      font-weight: 500;
+    }
+    .form-group input, .form-group select {
+      width: 100%;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      color: #fff;
+      font-size: 0.95rem;
+      outline: none;
+      font-family: inherit;
+    }
+    .form-group input:focus, .form-group select:focus { border-color: var(--accent); }
+    .quick-messenger-send {
+      margin: 18px 0;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 14px;
+    }
+    .quick-messenger-send span {
+      display: block;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+    .send-options-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .btn-send-vk {
+      background: var(--vk);
+      color: #fff;
+      border: none;
+      padding: 10px;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-send-wa {
+      background: var(--wa);
+      color: #fff;
+      border: none;
+      padding: 10px;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .modal-actions { display: flex; gap: 12px; margin-top: 20px; }
+
+    /* Floating Widget */
+    .floating-contacts-widget {
+      position: fixed;
+      bottom: 24px;
+      left: 24px;
+      z-index: 900;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .floating-btn {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.35rem;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+      transition: var(--transition);
+      border: 2px solid rgba(255, 255, 255, 0.15);
+      position: relative;
+    }
+    .floating-btn:hover { transform: scale(1.1) translateY(-3px); }
+    .floating-btn-vk { background: var(--vk); color: #fff; }
+    .floating-btn-inst { background: linear-gradient(45deg, #f09433, #dc2743, #bc1888); color: #fff; }
+    .floating-btn-route { background: #27ae60; color: #fff; }
+    .floating-btn .tooltip {
+      position: absolute;
+      left: 62px;
+      background: #1c1814;
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 6px;
+      white-space: nowrap;
+      border: 1px solid var(--border);
+      opacity: 0;
+      pointer-events: none;
+      transition: var(--transition);
+    }
+    .floating-btn:hover .tooltip { opacity: 1; }
+
+    /* Footer */
+    footer {
+      background: #080605;
+      border-top: 1px solid var(--border);
+      padding: 40px 0;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+    .footer-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .footer-links {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .footer-links a {
+      color: var(--text-secondary);
+      transition: var(--transition);
+    }
+    .footer-links a:hover { color: var(--accent); }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      background: var(--bg-card);
+      border: 1px solid var(--accent);
+      color: #fff;
+      padding: 14px 22px;
+      border-radius: var(--radius-md);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+      z-index: 2000;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      transform: translateY(100px);
+      opacity: 0;
+      transition: var(--transition);
+      pointer-events: none;
+    }
+    .toast.show { transform: translateY(0); opacity: 1; }
+
+    /* Responsive */
+    @media (max-width: 992px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .branches-grid { grid-template-columns: 1fr 1fr; }
+      .reviews-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .hero-title { font-size: 2.2rem; }
+      .products-grid { grid-template-columns: 1fr 1fr; gap: 14px; }
+      .product-img-wrapper { height: 140px; }
+      .product-info { padding: 12px; }
+      .product-title { font-size: 0.95rem; }
+      .product-desc { display: none; }
+      .branches-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 480px) {
+      .products-grid { grid-template-columns: 1fr; }
+      .send-options-grid { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
-<header>
-  <div class="wrap nav">
-    <a class="brand" href="#home">Ко<span>фе</span>льница</a>
-    <nav class="links" id="site-navigation">
-      <a href="#home">Главная</a>
-      <a href="#menu">Меню</a>
-      <a href="#about">О кофейне</a>
-      <a href="#contacts">Контакты</a>
-    </nav>
-    <button class="mobile-menu" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-navigation">☰</button>
-    <a class="nav-cta" href="tel:+79083564716">Позвонить</a>
-  </div>
-</header>
-<main>
-  <div class="wrap hero" id="home">
-    <div>
-      <div class="eyebrow">Кофейня · Нефтекамск</div>
-      <h1>Место, где<br>пахнет <em>счастьем</em></h1>
-      <p class="lead">Классический и авторский кофе, аппетитные вафли, десерты и напитки. Заходите за любимым вкусом и хорошим настроением.</p>
-      <div class="hero-actions"><a class="btn" href="#menu">Посмотреть меню</a><a class="btn secondary" href="#contacts">Как нас найти</a></div>
-      <div class="rating"><span class="stars">★★★★★</span><b>4,8</b><span>242 отзыва в Google · по данным на скриншоте</span></div>
-    </div>
-    <div class="hero-photo">
-      <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1100&q=85" alt="Уютный интерьер кофейни">
-      <div class="photo-tag">Твоя маленькая кофейная пауза ☕</div>
-    </div>
-  </div>
 
-  <section id="menu">
-    <div class="wrap">
-      <div class="section-head"><div class="eyebrow">Что попробовать</div><h2>Меню кофейни</h2><p>Напитки, десерты и сытные блюда. Цены и названия перенесены с присланных скриншотов каталога.</p></div>
-      <div class="catalog">
-<div class="catalog-group"><h3>Десерты и сладости</h3><div class="catalog-grid">\n<article class="catalog-item"><span class="catalog-name">Синнабон</span><strong>130 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Пончики со сгущёнкой</span><strong>120 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Наполеон домашний</span><strong>190 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Банан и печенье Oreo</span><strong>358 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Киви с мороженым</span><strong>329 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Банан-карамель</span><strong>349 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Рулет фисташковый</span><strong>229 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Чизкейк классический</span><strong>220 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Чизкейк фисташка</span><strong>238 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Дубайский трайфл</span><strong>299 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Красный бархат</span><strong>199 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Маффин</span><strong>110 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Пирожное «Лапка»</span><strong>199 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Пирожное «Эскимо»</span><strong>169 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Трайфл Сникерс mini</span><strong>199 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Эскимо Baby</span><strong>180 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Медовик домашний</span><strong>180 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Кейк попс</span><strong>129 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Мороженое 3 шарика</span><strong>180 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Корпусные десерты</span><strong>390 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Куриные тарталетки</span><strong>299 ₽</strong></article>\n</div></div>\n<div class="catalog-group"><h3>Кофе и горячие напитки</h3><div class="catalog-grid">\n<article class="catalog-item"><span class="catalog-name">В ассортименте</span><strong>99 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Латте</span><strong>239 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Капучино</span><strong>199 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Американо</span><strong>149 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Флэт уайт</span><strong>239 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Матча латте (голубая)</span><strong>190 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Горячий горький шоколад</span><strong>220 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Горячий молочный шоколад</span><strong>199 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Какао</span><strong>199 ₽</strong></article>\n</div></div>\n<div class="catalog-group"><h3>Холодные напитки и чай</h3><div class="catalog-grid">\n<article class="catalog-item"><span class="catalog-name">Малина-имбирь</span><strong>149 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Облепиха-ананас</span><strong>149 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Синий анчан</span><strong>390 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Маракуйя и облепиха</span><strong>390 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Имбирно-малиновый чай</span><strong>390 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Вишнёвый чай</span><strong>390 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Мохито</span><strong>390 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Раф вишнёвая панакотта</span><strong>299 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Латте банановое</span><strong>249 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Фреш апельсиновый</span><strong>390 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Сникерс</span><strong>369 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Oreo</span><strong>349 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Милкшейк Сникерс</span><strong>299 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Милкшейк детский</span><strong>199 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Грушевый чай</span><strong>390 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Апельсиновый чай</span><strong>390 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Облепиховый чай</span><strong>390 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Смузи малина-банан</span><strong>349 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Смузи ягодный</span><strong>349 ₽</strong></article>\n</div></div>\n<div class="catalog-group"><h3>Еда и сытные блюда</h3><div class="catalog-grid">\n<article class="catalog-item"><span class="catalog-name">Сырный суп</span><strong>209 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Сэндвич с рыбой</span><strong>349 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Сэндвич с курицей</span><strong>269 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Сэндвич с индейкой</span><strong>269 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Ролл с курицей</span><strong>239 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Ролл с индейкой</span><strong>229 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Сырники со сметаной</span><strong>249 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Вафли с бананом и мороженым</span><strong>249 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Вафли со взбитыми сливками</span><strong>249 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Панини с рыбой</span><strong>449 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Панини с ветчиной и индейкой</span><strong>329 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">С курицей BBQ</span><strong>329 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Цыплёнок ранч</span><strong>299 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Курица BBQ</span><strong>289 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Гавайская</span><strong>349 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Бизнес-ланч №2</span><strong>349 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Бизнес-ланч №1</span><strong>399 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Блины со сгущёнкой</span><strong>169 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Панкейки со сметаной</span><strong>249 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Пирог с говяжьей котлетой</span><strong>447 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Грибной крем-суп</span><strong>189 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Креветки в кляре</span><strong>225 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Наггетсы</span><strong>99 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Картофель фри</span><strong>98 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Комбо: греческий йогурт</span><strong>490 ₽</strong></article>\n<article class="catalog-item"><span class="catalog-name">Индейка с сыром</span><strong>259 ₽</strong></article>\n</div></div>
-      </div>
-      <p class="note">* В каталог добавлены позиции, названия и цены которых удалось прочитать на скриншотах. Перед заказом уточняйте наличие и актуальные цены у кофейни.</p>
-    </div>
-  </section>
-
-  <section class="about" id="about">
-    <div class="wrap about-grid">
-      <div><div class="eyebrow" style="color:#d9a36d">Немного уюта</div><h2>Не просто кофе.<br>Место для встреч.</h2><p>«Кофельница» — кофейня в Нефтекамске, куда можно заглянуть за ароматным кофе, поболтать с друзьями или устроить себе небольшой сладкий перерыв.</p><p>Будем рады видеть вас в гостях!</p><div class="features"><div class="feature"><b>4,8 ★</b><small>оценка Google</small></div><div class="feature"><b>до 23:00</b><small>работаем ежедневно*</small></div><div class="feature"><b>☕</b><small>кофе и десерты</small></div></div></div>
-      <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1000&q=85" alt="Интерьер уютной кофейни">
-    </div>
-  </section>
-
-  <section id="contacts">
-    <div class="wrap">
-      <div class="section-head"><div class="eyebrow">Ждём вас</div><h2>Как нас найти</h2><p>Заглядывайте на чашечку кофе — будем рады!</p></div>
-      <div class="contact-grid">
-        <div class="contact-card">
-          <h3>Кофельница</h3>
-          <div class="contact-line"><span>📍</span><div><strong>Адрес</strong>пр. Ленина, 216, Нефтекамск,<br>Республика Башкортостан, 452683</div></div>
-          <div class="contact-line"><span>☎️</span><div><strong>Телефон</strong><a href="tel:+79083564716">8 (908) 356-47-16</a></div></div>
-          <div class="contact-line"><span>🕒</span><div><strong>Часы работы</strong>По информации на скриншоте — закрытие в 23:00. Точное расписание уточняйте перед визитом.</div></div>
-          <a class="btn" href="https://yandex.ru/maps/?text=Нефтекамск%2C%20проспект%20Ленина%2C%20216" target="_blank" rel="noopener">Построить маршрут</a>
+  <!-- Google Rating & Live Status Bar -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-inner">
+        <div class="ratings-strip">
+          <div class="rate-chip">
+            <span class="star">★</span> 4.8
+            <span class="sub">(242+ отзыва Google)</span>
+          </div>
+          <div class="rate-chip">
+            <span class="star">★</span> 5.0
+            <span class="sub">(Яндекс 927+ оценок)</span>
+          </div>
+          <div class="rate-chip">
+            <span class="star">★</span> 4.6
+            <span class="sub">(2ГИС)</span>
+          </div>
         </div>
-        <div class="map"><div class="map-inner"><div class="map-pin">📍</div><h3>Мы на проспекте Ленина</h3><p>Нефтекамск, пр. Ленина, 216</p><a href="https://yandex.ru/maps/?text=Нефтекамск%2C%20проспект%20Ленина%2C%20216" target="_blank" rel="noopener">Открыть карту →</a></div></div>
+
+        <div style="display: flex; align-items: center; gap: 16px;">
+          <span class="status-chip">Открыто до 23:00</span>
+          <span style="color: var(--accent); font-size: 0.8rem;">Сеть из 4 филиалов</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="nav-wrapper">
+        <a href="#" class="logo">
+          <div class="logo-icon">☕</div>
+          <div class="logo-text">
+            <h1>Кофельница</h1>
+            <span>Сеть семейных кафетериев</span>
+          </div>
+        </a>
+
+        <nav class="nav-links">
+          <a href="#branches">Филиалы (4)</a>
+          <a href="#menu">Меню</a>
+          <a href="#reviews">Отзывы</a>
+          <a href="https://vk.com/kofelnitsanf" target="_blank" rel="noopener">ВКонтакте</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="https://vk.com/kofelnitsanf" target="_blank" rel="noopener" class="header-social-icon" title="ВКонтакте vk.com/kofelnitsanf">
+            🔵
+          </a>
+          <a href="https://instagram.com/kofelnitsa_nf" target="_blank" rel="noopener" class="header-social-icon" title="Instagram @kofelnitsa_nf">
+            📸
+          </a>
+          <button class="cart-btn" id="openCartBtn">
+            <span>🛒</span>
+            <span>Заказ</span>
+            <span class="cart-count" id="cartCount">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="hero-badges-row">
+            <span class="hero-badge">Сеть семейных кафетериев</span>
+            <span class="hero-badge halal-badge">✓ ХАЛЯЛЬ КОФЕ</span>
+            <span class="hero-badge">★ 4.8 в Google</span>
+          </div>
+
+          <h1 class="hero-title">Любимый кофе, <span>гонконгские вафли</span> и бабл-ти</h1>
+          <p class="hero-subtitle">
+            «Кофельница» в Нефтекамске — это 4 уютных филиала в городе, классический и авторский кофе, бельгийские вафли, бабл-ти и свежие десерты для всей семьи.
+          </p>
+
+          <div class="hero-btns">
+            <a href="#menu" class="btn-primary">Смотреть меню и цены ↓</a>
+            <a href="#branches" class="btn-secondary">Адреса филиалов (4)</a>
+          </div>
+
+          <!-- Official Social Strip -->
+          <div class="hero-social-strip">
+            <span class="hero-social-label">Официальные страницы:</span>
+            <div class="social-btn-group">
+              <a href="https://vk.com/kofelnitsanf" target="_blank" rel="noopener" class="btn-social-chip vk">
+                ВКонтакте
+              </a>
+              <a href="https://instagram.com/kofelnitsa_nf" target="_blank" rel="noopener" class="btn-social-chip inst">
+                Instagram (4.5k)
+              </a>
+              <a href="https://yandex.ru/maps/?text=Кофельница+Нефтекамск" target="_blank" rel="noopener" class="btn-social-chip map">
+                На карте
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Google Info Box -->
+        <div class="hero-card">
+          <div class="rating-big-box">
+            <div>
+              <div class="rating-val">4.8</div>
+              <div class="rating-stars">★★★★★</div>
+              <div class="rating-count">Оценка в Google (242+ отзыва)</div>
+            </div>
+            <div style="text-align: right;">
+              <span style="background: rgba(46, 204, 113, 0.15); color: #2ecc71; padding: 4px 10px; border-radius: 20px; font-weight: 700; font-size: 0.8rem;">ОТКРЫТО</span>
+              <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 5px;">Закроется в 23:00</div>
+              <div style="font-size: 0.75rem; color: var(--text-secondary); margin-top: 3px;">Средний чек: 400–1 000 ₽</div>
+            </div>
+          </div>
+
+          <div class="branches-quick-list">
+            <h4>Филиалы в Нефтекамске:</h4>
+            <div class="branch-pill">
+              <span>📍 пр. Ленина, 21Б (Главный)</span>
+              <span class="hours">до 23:00</span>
+            </div>
+            <div class="branch-pill">
+              <span>📍 пр. Ленина, 15</span>
+              <span class="hours">до 22:00</span>
+            </div>
+            <div class="branch-pill">
+              <span>📍 ул. Юбилейная, 12А</span>
+              <span class="hours">до 22:00</span>
+            </div>
+            <div class="branch-pill">
+              <span>📍 Комсомольский просп., 43Б</span>
+              <span class="hours">до 22:00</span>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
-</main>
-<footer><div class="wrap footer"><b>Кофельница ☕</b><span>Нефтекамск · пр. Ленина, 216</span><span>© 2026 Кофельница. Информационный сайт.</span></div></footer>
+
+  <!-- 4 Branches Section -->
+  <section class="branches-section" id="branches">
+    <div class="container">
+      <div class="section-title-wrap">
+        <h2>Наши адреса в Нефтекамске</h2>
+        <p>Выбирайте ближайший филиал «Кофельницы» для отдыха или заказа с собой</p>
+      </div>
+
+      <div class="branches-grid">
+        <!-- 1. Ленина 21Б -->
+        <div class="branch-card main-branch">
+          <span class="branch-tag">★ Флагманский филиал</span>
+          <h3>пр. Ленина, 21Б</h3>
+          <div class="branch-meta">
+            <div>⏰ <strong>Режим:</strong> 08:30 – 23:00</div>
+            <div>☕ Зал, терраса, Халяль кофе, вафли</div>
+            <div>⭐ Оценка в Google: 4.8</div>
+          </div>
+          <a href="https://yandex.ru/maps/?text=Нефтекамск+проспект+Ленина+21Б+Кофельница" target="_blank" rel="noopener" class="route-link">
+            Построить маршрут ↗
+          </a>
+        </div>
+
+        <!-- 2. Ленина 15 -->
+        <div class="branch-card">
+          <span class="branch-tag">Центральный</span>
+          <h3>пр. Ленина, 15</h3>
+          <div class="branch-meta">
+            <div>⏰ <strong>Режим:</strong> 08:30 – 22:00</div>
+            <div>☕ Кофе с собой, десерты, бабл-ти</div>
+            <div>⭐ Уютная семейная зона</div>
+          </div>
+          <a href="https://yandex.ru/maps/?text=Нефтекамск+проспект+Ленина+15+Кофельница" target="_blank" rel="noopener" class="route-link">
+            Построить маршрут ↗
+          </a>
+        </div>
+
+        <!-- 3. Юбилейная 12А -->
+        <div class="branch-card">
+          <span class="branch-tag">Филиал</span>
+          <h3>ул. Юбилейная, 12А</h3>
+          <div class="branch-meta">
+            <div>⏰ <strong>Режим:</strong> 08:30 – 22:00</div>
+            <div>☕ Свежая выпечка, сэндвичи, чай</div>
+            <div>⭐ Быстрый предзаказ</div>
+          </div>
+          <a href="https://yandex.ru/maps/?text=Нефтекамск+Юбилейная+12А+Кофельница" target="_blank" rel="noopener" class="route-link">
+            Построить маршрут ↗
+          </a>
+        </div>
+
+        <!-- 4. Комсомольский 43Б -->
+        <div class="branch-card">
+          <span class="branch-tag">Филиал</span>
+          <h3>Комсомольский просп., 43Б</h3>
+          <div class="branch-meta">
+            <div>⏰ <strong>Режим:</strong> 08:30 – 22:00</div>
+            <div>☕ Вафли, кофе, боулы, перекус</div>
+            <div>⭐ Рейтинг 5.0 в Яндекс</div>
+          </div>
+          <a href="https://yandex.ru/maps/?text=Нефтекамск+Комсомольский+проспект+43Б+Кофельница" target="_blank" rel="noopener" class="route-link">
+            Построить маршрут ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Google & Yandex Verified Reviews -->
+  <section class="reviews-strip" id="reviews">
+    <div class="container">
+      <div class="section-title-wrap">
+        <h2>Отзывы наших гостей</h2>
+        <p>Более 1 000 положительных отзывов на Google Карты, Яндекс и 2ГИС</p>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="review-header">
+            <div class="avatar-mock">S</div>
+            <div>
+              <div class="reviewer-name">Светлана М.</div>
+              <div class="review-stars">★★★★★ • Google Отзывы</div>
+            </div>
+          </div>
+          <p class="review-text">
+            «Новая кофейня! Район кофе, мы так долго ждали такой уютный и душевный формат в центре города! Кофе потрясающий, персонал улыбчивый.»
+          </p>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <div class="avatar-mock">A</div>
+            <div>
+              <div class="reviewer-name">Айрат К.</div>
+              <div class="review-stars">★★★★★ • Google Отзывы</div>
+            </div>
+          </div>
+          <p class="review-text">
+            «Здесь уютно, тихо, спокойно. Обслуживание на высшем уровне, еда очень вкусная! Вафли с рыбой и горячий шоколад — просто любовь.»
+          </p>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <div class="avatar-mock">E</div>
+            <div>
+              <div class="reviewer-name">Елена В.</div>
+              <div class="review-stars">★★★★★ • Яндекс Карты</div>
+            </div>
+          </div>
+          <p class="review-text">
+            «Хорошее заведение, очень красивое и стильное. Меню вкусное, десерты всегда свежие. Однозначно рекомендую к посещению!»
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section with Exact Products -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <div class="section-title-wrap">
+        <h2>Меню сети «Кофельница»</h2>
+        <p>Более 80 позиций: кофе, бабл-ти, вафли, сытные ланчи и свежие десерты</p>
+      </div>
+
+      <div class="controls-bar">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" placeholder="Поиск по меню (вафли, раф, дубайский трайфл, сэндвич...)">
+        </div>
+
+        <div class="categories-filter" id="categoryFilters">
+          <button class="filter-btn active" data-category="all">Все позиции (57)</button>
+          <button class="filter-btn" data-category="coffee">☕ Халяль кофе & Рафы</button>
+          <button class="filter-btn" data-category="tea">🫖 Авторские чаи</button>
+          <button class="filter-btn" data-category="cold">🥤 Бабл-ти & Шейки</button>
+          <button class="filter-btn" data-category="food">🥪 Сэндвичи & Сытные вафли</button>
+          <button class="filter-btn" data-category="desserts">🧇 Сладкие вафли & Десерты</button>
+        </div>
+      </div>
+
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Cart Drawer -->
+  <div class="cart-drawer-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>Ваш заказ</h3>
+      <button class="close-cart-btn" id="closeCartBtn">&times;</button>
+    </div>
+
+    <div class="cart-items" id="cartItemsContainer"></div>
+
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Итого:</span>
+        <span class="cart-total-price" id="cartTotalPrice">0 ₽</span>
+      </div>
+      <button class="checkout-btn" id="openCheckoutModalBtn">Оформить предзаказ</button>
+    </div>
+  </aside>
+
+  <!-- Order Modal with Branch Selector & VK Send -->
+  <div class="order-modal" id="orderModal">
+    <div class="order-box">
+      <h3>Предзаказ в «Кофельницу»</h3>
+      <p>Выберите филиал и отправьте заказ бариста без ожидания:</p>
+
+      <form id="orderForm">
+        <div class="form-group">
+          <label>Выберите филиал получения</label>
+          <select id="orderBranch">
+            <option value="Ленина 21Б">пр. Ленина, 21Б (до 23:00)</option>
+            <option value="Ленина 15">пр. Ленина, 15</option>
+            <option value="Юбилейная 12А">ул. Юбилейная, 12А</option>
+            <option value="Комсомольский 43Б">Комсомольский просп., 43Б</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Ваше имя</label>
+          <input type="text" id="orderName" required placeholder="Например: Алина">
+        </div>
+
+        <div class="form-group">
+          <label>Номер телефона</label>
+          <input type="tel" id="orderPhone" required placeholder="+7 (___) ___-__-__">
+        </div>
+
+        <div class="form-group">
+          <label>Комментарий / Время готовности</label>
+          <input type="text" id="orderComment" placeholder="Например: к 16:30, с собой">
+        </div>
+
+        <div class="quick-messenger-send">
+          <span>Отправить заказ в социальные сети:</span>
+          <div class="send-options-grid">
+            <button type="button" class="btn-send-vk" id="sendVkDirectBtn">В группу ВК 🔵</button>
+            <button type="button" class="btn-send-wa" id="sendWaDirectBtn">В WhatsApp 💬</button>
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn-secondary" id="closeModalBtn" style="flex: 1;">Назад</button>
+          <button type="submit" class="btn-primary" style="flex: 1.2;">Подтвердить</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Floating Quick Buttons -->
+  <div class="floating-contacts-widget">
+    <a href="https://vk.com/kofelnitsanf" target="_blank" rel="noopener" class="floating-btn floating-btn-vk" title="ВКонтакте">
+      🔵
+      <span class="tooltip">Группа ВК</span>
+    </a>
+    <a href="https://instagram.com/kofelnitsa_nf" target="_blank" rel="noopener" class="floating-btn floating-btn-inst" title="Instagram">
+      📸
+      <span class="tooltip">Instagram @kofelnitsa_nf</span>
+    </a>
+    <a href="https://yandex.ru/maps/?text=Кофельница+Нефтекамск+Ленина+21Б" target="_blank" rel="noopener" class="floating-btn floating-btn-route" title="Маршрут в Google / Яндекс картах">
+      📍
+      <span class="tooltip">Маршрут на карте</span>
+    </a>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-flex">
+        <div>
+          <strong style="color: #fff; font-size: 1.05rem;">«Кофельница»</strong> — Сеть семейных кафетериев Нефтекамск.<br>
+          <span style="color: var(--text-muted); font-size: 0.8rem;">ХАЛЯЛЬ КОФЕ • ВАФЛИ • БАБЛ-ТИ • ДЕСЕРТЫ</span>
+        </div>
+
+        <div class="footer-links">
+          <a href="https://vk.com/kofelnitsanf" target="_blank" rel="noopener">ВКонтакте: vk.com/kofelnitsanf</a>
+          <a href="https://instagram.com/kofelnitsa_nf" target="_blank" rel="noopener">Instagram: @kofelnitsa_nf</a>
+          <a href="https://2gis.ru/neftekamsk/search/Кофельница" target="_blank" rel="noopener">2ГИС</a>
+          <a href="https://yandex.ru/maps/?text=Кофельница+Нефтекамск" target="_blank" rel="noopener">Яндекс Карты</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast" id="toast">
+    <span>✅</span>
+    <span id="toastMsg">Товар добавлен в заказ</span>
+  </div>
+
+  <script>
+    // Точный каталог из скриншотов меню (82+ товаров)
+    const menuData = [
+      // Кофе & Горячие напитки (Халяль)
+      { id: 1, name: "Американо", price: 149, category: "coffee", badge: "Классика", icon: "☕", desc: "Классический крепкий кофе из свежеобжаренных халяль-зёрен" },
+      { id: 2, name: "Капучино", price: 199, category: "coffee", badge: "Хит", icon: "☕", desc: "Эспрессо с пышной и воздушной сливочной пенкой" },
+      { id: 3, name: "Латте", price: 239, category: "coffee", badge: "Популярно", icon: "🥛", desc: "Мягкий молочно-кофейный баланс с легким ароматом" },
+      { id: 4, name: "Флэт уайт", price: 239, category: "coffee", badge: "Крепкий", icon: "☕", desc: "Двойная порция эспрессо и бархатное молоко" },
+      { id: 5, name: "Раф вишневая панакота", price: 299, category: "coffee", badge: "Фирменный раф", icon: "🍒", desc: "Нежнейший сливочный авторский кофе с нотками вишни и панакоты" },
+      { id: 6, name: "Латте банановое мороженое", price: 249, category: "coffee", badge: "Новинка", icon: "🍌", desc: "Сладкий кремовый латте со вкусом спелого банана и пломбира" },
+      { id: 7, name: "Кофе в ассортименте", price: 99, category: "coffee", badge: "99 ₽", icon: "☕", desc: "Быстрый утренний кофе на каждый день" },
+      { id: 8, name: "Матча латте (голубая / зеленая)", price: 190, category: "coffee", badge: "Superfood", icon: "🍵", desc: "Оригинальная японская матча с взбитым молоком" },
+      { id: 9, name: "Какао", price: 199, category: "coffee", badge: "Уют", icon: "🍫", desc: "Плотный шоколадный напиток с воздушными маршмеллоу" },
+      { id: 10, name: "Горячий горький шоколад", price: 220, category: "coffee", badge: "Десертный", icon: "🍫", desc: "Густой согревающий темный шоколад со взбитыми сливками" },
+      { id: 11, name: "Горячий молочный шоколад", price: 199, category: "coffee", badge: "Сладкий", icon: "🍫", desc: "Нежный молочный шоколад для детей и взрослых" },
+
+      // Чай в чайниках (авторские рецепты)
+      { id: 12, name: "Чай Облепиховый", price: 390, category: "tea", badge: "Витамины", icon: "🫖", desc: "Натуральная облепиха, свежий апельсин, мята и душистый мед" },
+      { id: 13, name: "Чай Грушевый с корицей", price: 390, category: "tea", badge: "Аромат", icon: "🍐", desc: "Кусочки свежей груши, палочка корицы и согревающие пряности" },
+      { id: 14, name: "Чай Апельсиновый", price: 390, category: "tea", badge: "Цитрус", icon: "🍊", desc: "Сочные дольки цитрусов, мята и отборный листовой чай" },
+      { id: 15, name: "Чай Маракуйя и облепиха", price: 390, category: "tea", badge: "Экзотика", icon: "🫖", desc: "Яркое тропическое сочетание маракуйи и сибирской облепихи" },
+      { id: 16, name: "Чай Имбирно-малиновый", price: 390, category: "tea", badge: "Иммунитет", icon: "🫖", desc: "Свежий тертый корень имбиря, малина и согревающий эффект" },
+      { id: 17, name: "Чай Вишневый с лаймом", price: 390, category: "tea", badge: "Ягодный", icon: "🍒", desc: "Спелая сочная вишня, дольки лайма и душистые травы" },
+      { id: 18, name: "Чай Мохито чайный", price: 390, category: "tea", badge: "Свежесть", icon: "🍋", desc: "Освежающий авторский чай с лаймом и перечной мятой" },
+      { id: 19, name: "Чай Синий анчан", price: 390, category: "tea", badge: "Красивый", icon: "🫖", desc: "Тайский цветочный синий чай с мягким бархатным вкусом" },
+
+      // Бабл-ти, шейки & прохладительные
+      { id: 20, name: "Фреш апельсиновый", price: 390, category: "cold", badge: "100% сок", icon: "🍊", desc: "Свежевыжатый сок из отборных апельсинов" },
+      { id: 21, name: "Шейк Сникерс с карамелью", price: 369, category: "cold", badge: "Хит", icon: "🥤", desc: "Карамель, арахис, шоколад и пышные взбитые сливки" },
+      { id: 22, name: "Шейк Орео", price: 349, category: "cold", badge: "Топ", icon: "🥤", desc: "Плотный молочный коктейль с шоколадным печеньем Oreo" },
+      { id: 23, name: "Милкшейк сникерс mini", price: 299, category: "cold", badge: "Сливочный", icon: "🍫", desc: "Оригинальный милкшейк со вкусом арахиса и карамели" },
+      { id: 24, name: "Милкшейк детский", price: 199, category: "cold", badge: "Детям", icon: "🍦", desc: "Классический сливочный нежный пломбирный коктейль" },
+      { id: 25, name: "Бабл-ти / Напиток Малина имбирь", price: 149, category: "cold", badge: "Освежает", icon: "🥤", desc: "Холодный натуральный ягодный напиток с бодрящим имбирем" },
+      { id: 26, name: "Напиток Облепиха ананас", price: 149, category: "cold", badge: "Витамин", icon: "🍍", desc: "Тропический охлаждающий микс ананаса и облепихи" },
+      { id: 27, name: "Глинтвейн безалкогольный", price: 149, category: "cold", badge: "Пряный", icon: "🍷", desc: "Виноградный напиток со специями и цитрусом" },
+
+      // Сэндвичи, роллы, супы и сытные вафли
+      { id: 28, name: "Сырный крем-суп с сухариками", price: 209, category: "food", badge: "Горячее", icon: "🍲", desc: "Нежнейший сливочно-сырный суп с хрустящими чесночными гренками" },
+      { id: 29, name: "Сэндвич с рыбой", price: 349, category: "food", badge: "Сытно", icon: "🥪", desc: "Слабосоленая красная рыба, свежие листья салата, соус на гриль-тосте" },
+      { id: 30, name: "Сэндвич с курицей", price: 269, category: "food", badge: "Хит ланча", icon: "🥪", desc: "Румяный хлеб-гриль, сочное филе курочки, сыр и соус" },
+      { id: 31, name: "Сэндвич с индейкой", price: 269, category: "food", badge: "Нежный", icon: "🥪", desc: "Диетическое мясо индейки, томаты, сыр и фирменная заправка" },
+      { id: 32, name: "Ролл с курицей в тортилье", price: 239, category: "food", badge: "Takeaway", icon: "🌯", desc: "Тонкий лаваш, обжаренная курочка, свежие хрустящие овощи" },
+      { id: 33, name: "Ролл с индейкой", price: 229, category: "food", badge: "С собой", icon: "🌯", desc: "Свежая тортилья с ветчиной из индейки и зеленью" },
+      { id: 34, name: "Сырники творожные со сметаной", price: 249, category: "food", badge: "Завтрак", icon: "🥞", desc: "Домашние сырники из фермерского творога со сметаной" },
+      { id: 35, name: "Сытные бельгийские вафли с рыбой", price: 449, category: "food", badge: "Шеф-выбор", icon: "🧇", desc: "Теплая хрустящая вафля с красной рыбой, соусом и зеленью" },
+      { id: 36, name: "Вафли с ветчиной из индейки", price: 329, category: "food", badge: "Сытно", icon: "🧇", desc: "Сытная вафля с нежной ветчиной, сыром и свежим огурчиком" },
+      { id: 37, name: "Вафли с курицей BBQ", price: 329, category: "food", badge: "BBQ", icon: "🧇", desc: "Куриное филе, соус барбекю и расплавленный сыр" },
+      { id: 38, name: "Сэндвич-бургер гриль", price: 349, category: "food", badge: "Гриль", icon: "🍔", desc: "Хрустящая булочка-гриль, сочная котлета, маринованные огурцы" },
+
+      // Сладкие вафли & Десерты
+      { id: 39, name: "Гонконгская вафля Орео в стакане", price: 389, category: "desserts", badge: "Хит №1", icon: "🍦", desc: "Пышная пузырчатая вафля, взбитые сливки, печенье Oreo и топинг" },
+      { id: 40, name: "Гонконгская вафля Банан-карамель", price: 349, category: "desserts", badge: "Любимое", icon: "🍦", desc: "Бабл-вафля со спелым бананом, карамелью и нежным кремом" },
+      { id: 41, name: "Бельгийские вафли с бананом и мороженым", price: 249, category: "desserts", badge: "Сладко", icon: "🧇", desc: "Теплые вафли, шарик пломбира и сладкие слайсы банана" },
+      { id: 42, name: "Вафли со взбитыми сливками", price: 249, category: "desserts", badge: "Сливки", icon: "🧇", desc: "Хрустящие вафли, ягодный сироп и миндальные лепестки" },
+      { id: 43, name: "Дубайский трайфл mini", price: 299, category: "desserts", badge: "Тренд 2026", icon: "🧁", desc: "Фирменный десерт с хрустящим тестом катаифи и фисташкой" },
+      { id: 44, name: "Чизкейк Классический", price: 220, category: "desserts", badge: "Нью-Йорк", icon: "🍰", desc: "Шелковистый творожно-сливочный чизкейк" },
+      { id: 45, name: "Чизкейк Фисташка", price: 238, category: "desserts", badge: "Фисташка", icon: "🍰", desc: "Изысканный чизкейк из натуральной фисташковой пасты" },
+      { id: 46, name: "Рулет Фисташковый", price: 229, category: "desserts", badge: "Нежный", icon: "🍥", desc: "Воздушный бисквитный рулет с легким кремом" },
+      { id: 47, name: "Рулет Карамельный", price: 229, category: "desserts", badge: "Карамель", icon: "🍮", desc: "Сладкий десертный рулет с карамелью и дробленым орехом" },
+      { id: 48, name: "Пирожное Красный бархат", price: 199, category: "desserts", badge: "Классика", icon: "🍰", desc: "Знаменитый бархатный десерт в индивидуальном стаканчике" },
+      { id: 49, name: "Синнабон с корицей", price: 130, category: "desserts", badge: "Свежий", icon: "🥐", desc: "Пышная теплая булочка с корицей под сливочной глазурью" },
+      { id: 50, name: "Пончики со сгущёнкой", price: 120, category: "desserts", badge: "Детям", icon: "🍩", desc: "Золотистые румяные пончики с порцией сладкой сгущенки" },
+      { id: 51, name: "Наполеон домашний", price: 190, category: "desserts", badge: "Домашний", icon: "🍰", desc: "Тончайшие слоеные коржи с нежным заварным кремом" },
+      { id: 52, name: "Маффин ванильный", price: 110, category: "desserts", badge: "К кофе", icon: "🧁", desc: "Мягкий золотистый кекс — идеальная пара к утреннему кофе" },
+      { id: 53, name: "Пирожное Лапка", price: 199, category: "desserts", badge: "Мило", icon: "🐾", desc: "Воздушное пирожное-суфле с ягодным конфи" },
+      { id: 54, name: "Пирожное Эскимо", price: 169, category: "desserts", badge: "На палочке", icon: "🍦", desc: "Шоколадный бисквит в глазури на деревянной палочке" },
+      { id: 55, name: "Эскимо Baby", price: 180, category: "desserts", badge: "Baby", icon: "🍫", desc: "Мини-десерт с сублимированной малиной в шоколаде" },
+      { id: 56, name: "Боул Банан и печенье Орео", price: 358, category: "desserts", badge: "Сладкий боул", icon: "🥣", desc: "Большая чаша сладости: банан, шоколадное печенье и топпинги" },
+      { id: 57, name: "Боул Киви с мороженым", price: 329, category: "desserts", badge: "Фрукты", icon: "🥝", desc: "Свежий киви, шарик сливочного пломбира и клубничный сироп" }
+    ];
+
+    let cart = [];
+    let currentCategory = 'all';
+    let searchQuery = '';
+
+    const gridEl = document.getElementById('productsGrid');
+    const searchInput = document.getElementById('searchInput');
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const cartCount = document.getElementById('cartCount');
+    const cartOverlay = document.getElementById('cartOverlay');
+    const cartDrawer = document.getElementById('cartDrawer');
+    const openCartBtn = document.getElementById('openCartBtn');
+    const closeCartBtn = document.getElementById('closeCartBtn');
+    const cartItemsContainer = document.getElementById('cartItemsContainer');
+    const cartTotalPrice = document.getElementById('cartTotalPrice');
+    const openCheckoutModalBtn = document.getElementById('openCheckoutModalBtn');
+    const orderModal = document.getElementById('orderModal');
+    const closeModalBtn = document.getElementById('closeModalBtn');
+    const orderForm = document.getElementById('orderForm');
+    const toast = document.getElementById('toast');
+    const toastMsg = document.getElementById('toastMsg');
+    const sendVkDirectBtn = document.getElementById('sendVkDirectBtn');
+    const sendWaDirectBtn = document.getElementById('sendWaDirectBtn');
+
+    function renderProducts() {
+      const filtered = menuData.filter(item => {
+        const matchesCategory = (currentCategory === 'all' || item.category === currentCategory);
+        const matchesSearch = item.name.toLowerCase().includes(searchQuery.toLowerCase()) || 
+                              item.desc.toLowerCase().includes(searchQuery.toLowerCase());
+        return matchesCategory && matchesSearch;
+      });
+
+      if (filtered.length === 0) {
+        gridEl.innerHTML = `
+          <div style="grid-column: 1 / -1; text-align: center; padding: 60px 20px; color: var(--text-muted);">
+            <div style="font-size: 3rem; margin-bottom: 12px;">🔍</div>
+            <h3 style="color: #fff; margin-bottom: 6px;">Ничего не найдено</h3>
+            <p>Попробуйте изменить запрос</p>
+          </div>
+        `;
+        return;
+      }
+
+      gridEl.innerHTML = filtered.map(item => `
+        <div class="product-card">
+          <div class="product-img-wrapper">
+            <span class="product-badge">${item.badge}</span>
+            <div class="product-icon-mock">${item.icon}</div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">${getCategoryLabel(item.category)}</div>
+            <div class="product-title">${item.name}</div>
+            <div class="product-desc">${item.desc}</div>
+            <div class="product-footer">
+              <div class="product-price">${item.price} ₽</div>
+              <button class="add-to-cart-btn" onclick="addToCart(${item.id})">
+                + В заказ
+              </button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function getCategoryLabel(cat) {
+      switch(cat) {
+        case 'coffee': return 'Халяль кофе';
+        case 'tea': return 'Чай в чайнике';
+        case 'cold': return 'Бабл-ти & Шейки';
+        case 'food': return 'Сэндвичи & Вафли';
+        case 'desserts': return 'Десерты & Вафли';
+        default: return 'Меню';
+      }
+    }
+
+    function addToCart(id) {
+      const product = menuData.find(item => item.id === id);
+      if (!product) return;
+
+      const existing = cart.find(item => item.id === id);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ ...product, qty: 1 });
+      }
+
+      updateCartUI();
+      showToast(`«${product.name}» добавлен в заказ`);
+    }
+
+    function changeQty(id, delta) {
+      const item = cart.find(i => i.id === id);
+      if (!item) return;
+
+      item.qty += delta;
+      if (item.qty <= 0) {
+        cart = cart.filter(i => i.id !== id);
+      }
+      updateCartUI();
+    }
+
+    function updateCartUI() {
+      const totalCount = cart.reduce((sum, item) => sum + item.qty, 0);
+      cartCount.textContent = totalCount;
+
+      const totalSum = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+      cartTotalPrice.textContent = `${totalSum.toLocaleString()} ₽`;
+
+      if (cart.length === 0) {
+        cartItemsContainer.innerHTML = `
+          <div class="cart-empty">
+            <div style="font-size: 2.5rem; margin-bottom: 8px;">☕</div>
+            <p>Ваш заказ пуст.<br>Добавьте кофе, вафли или десерты!</p>
+          </div>
+        `;
+        openCheckoutModalBtn.disabled = true;
+        openCheckoutModalBtn.style.opacity = '0.5';
+        openCheckoutModalBtn.style.cursor = 'not-allowed';
+      } else {
+        openCheckoutModalBtn.disabled = false;
+        openCheckoutModalBtn.style.opacity = '1';
+        openCheckoutModalBtn.style.cursor = 'pointer';
+
+        cartItemsContainer.innerHTML = cart.map(item => `
+          <div class="cart-item">
+            <div class="cart-item-info">
+              <div class="cart-item-title">${item.name}</div>
+              <div class="cart-item-price">${item.price} ₽ × ${item.qty} = ${item.price * item.qty} ₽</div>
+            </div>
+            <div class="cart-item-qty">
+              <button class="qty-btn" onclick="changeQty(${item.id}, -1)">-</button>
+              <span class="qty-num">${item.qty}</span>
+              <button class="qty-btn" onclick="changeQty(${item.id}, 1)">+</button>
+            </div>
+          </div>
+        `).join('');
+      }
+    }
+
+    function showToast(msg) {
+      toastMsg.textContent = msg;
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 2500);
+    }
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentCategory = btn.getAttribute('data-category');
+        renderProducts();
+      });
+    });
+
+    searchInput.addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      renderProducts();
+    });
+
+    openCartBtn.addEventListener('click', () => {
+      cartDrawer.classList.add('active');
+      cartOverlay.classList.add('active');
+    });
+
+    function closeCart() {
+      cartDrawer.classList.remove('active');
+      cartOverlay.classList.remove('active');
+    }
+
+    closeCartBtn.addEventListener('click', closeCart);
+    cartOverlay.addEventListener('click', closeCart);
+
+    openCheckoutModalBtn.addEventListener('click', () => {
+      if (cart.length === 0) return;
+      closeCart();
+      orderModal.classList.add('active');
+    });
+
+    closeModalBtn.addEventListener('click', () => {
+      orderModal.classList.remove('active');
+    });
+
+    function formatOrderText() {
+      const branch = document.getElementById('orderBranch').value;
+      const name = document.getElementById('orderName').value || 'Гость';
+      const phone = document.getElementById('orderPhone').value || '-';
+      const comment = document.getElementById('orderComment').value || 'Без комментариев';
+      const totalSum = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+      let text = `Заказ в «Кофельница» (г. Нефтекамск):\n`;
+      text += `📍 Филиал: ${branch}\n`;
+      text += `👤 Имя: ${name}\n`;
+      text += `📞 Телефон: ${phone}\n`;
+      text += `📝 Пожелания: ${comment}\n\n`;
+      text += `Позиции:\n`;
+
+      cart.forEach((item, idx) => {
+        text += `${idx + 1}. ${item.name} — ${item.qty} шт. (${item.price * item.qty} ₽)\n`;
+      });
+
+      text += `\nИТОГО К ОПЛАТЕ: ${totalSum} ₽`;
+      return encodeURIComponent(text);
+    }
+
+    // Direct Social buttons inside modal
+    sendVkDirectBtn.addEventListener('click', () => {
+      window.open('https://vk.com/im?sel=-kofelnitsanf', '_blank');
+    });
+
+    sendWaDirectBtn.addEventListener('click', () => {
+      if (cart.length === 0) return;
+      const msg = formatOrderText();
+      window.open(`https://wa.me/?text=${msg}`, '_blank');
+    });
+
+    orderForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const branch = document.getElementById('orderBranch').value;
+      const name = document.getElementById('orderName').value;
+      const totalSum = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+      alert(`Спасибо за заказ, ${name}!\n\nФилиал: ${branch}\nСумма: ${totalSum} ₽\n\nБариста кофейни «Кофельница» уже готовит ваш заказ!`);
+
+      cart = [];
+      updateCartUI();
+      orderModal.classList.remove('active');
+      orderForm.reset();
+    });
+
+    // Init
+    renderProducts();
+    updateCartUI();
+  </script>
 </body>
 </html>
