@@ -1587,14 +1587,24 @@
       `).join('');
     }
 
-    function getCategoryLabel(cat) {
-      switch(cat) {
-        case 'coffee': return 'Халяль кофе';
-        case 'tea': return 'Чай в чайнике';
-        case 'cold': return 'Бабл-ти & Шейки';
-        case 'food': return 'Сэндвичи & Вафли';
-        case 'desserts': return 'Десерты & Вафли';
-        default: return 'Меню';
+  function getCategoryLabel(item) {
+  const name = item.name.toLowerCase();
+
+  if (name.includes('морожен')) return 'Мороженое';
+  if (name.includes('бабл') || name.includes('bubble')) return 'Бабл-ти';
+  if (name.includes('шейк') || name.includes('милкшейк')) return 'Коктейль';
+  if (name.includes('чай')) return 'Чай';
+  if (name.includes('вафл')) return 'Вафли';
+  if (name.includes('боул')) return 'Боул';
+  if (name.includes('суп')) return 'Суп';
+  if (name.includes('сэндвич') || name.includes('ролл')) return 'Сэндвичи и роллы';
+  if (name.includes('кофе') || name.includes('капучино') ||
+      name.includes('латте') || name.includes('раф') ||
+      name.includes('американо') || name.includes('флэт')) return 'Кофе';
+  if (name.includes('напиток') || name.includes('фреш') ||
+      name.includes('глинтвейн')) return 'Напиток';
+
+  return 'Десерт';
       }
     }
 
